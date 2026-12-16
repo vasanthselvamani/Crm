@@ -1,0 +1,6 @@
+{
+  "name": "LedgerLine CRM",
+  "description": "Local-first customer tracking system with CSV and JSON storage, WhatsApp templates, call logging, follow-up reminders, and backup tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

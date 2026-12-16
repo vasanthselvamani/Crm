@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "defaultCountryCode": "91",
+  "customerTypes": [
+    "Individual",
+    "Business"
+  ],
+  "enquirySources": [
+    "Walk-in",
+    "Referral",
+    "Online Ad",
+    "Phone Enquiry",
+    "Other"
+  ],
+  "statuses": [
+    "New",
+    "Pending",
+    "Interested",
+    "Converted",
+    "Rejected",
+    "Inactive"
+  ],
+  "feedbackCategories": [
+    "Interested",
+    "Not interested",
+    "No answer",
+    "Call Later",
+    "Converted",
+    "Rejected"
+  ],
+  "lastIds": {
+    "customer": 7,
+    "activity": 10,
+    "appointment": 5
+  }
+}

@@ -1,0 +1,11 @@
+ActivityID,CustomerID,Type,DateTime,Result,Notes
+ACT0001,CUS0001,Call,2026-12-10T14:30,No answer,Left brief callback message
+ACT0002,CUS0001,WhatsApp,2026-12-11T10:15,Message Sent,Sent Intro Message template with brochure highlights
+ACT0003,CUS0002,Call,2026-12-13T11:45,Interested,Confirmed budget range and asked for office visit
+ACT0004,CUS0003,Call,2026-12-12T16:20,Call Later,Busy in transit; asked to follow up this week
+ACT0005,CUS0004,Visit,2026-12-06T15:00,Converted,Signed agreement at branch desk
+ACT0006,CUS0005,WhatsApp,2026-12-15T17:10,Message Sent,Shared catalog overview via WhatsApp
+ACT0007,CUS0006,Call,2026-12-08T12:00,Not interested,Proceeding with existing bank
+ACT0008,CUS0007,WhatsApp,2026-12-16T14:14,Message Sent,"Template ""Intro Message"": Hello Priya Nair, thank you for reaching out to us via Walk-in. Let us know a convenient time to discuss your requirements."
+ACT0009,CUS0007,Call,2026-12-16T14:14,Interested,Wants loan brochure by Friday
+ACT0010,CUS0007,Appointment,2026-12-16T14:14,Scheduled,Home Loan Consultation on 2026-12-17 10:30 at Head Office

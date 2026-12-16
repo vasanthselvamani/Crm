@@ -1,0 +1,6 @@
+AppointmentID,CustomerID,DateTime,Location,Purpose,Status
+APT0001,CUS0001,2026-12-16T15:30,"Head Office, Cabin 2",Home Loan Eligibility Review,Scheduled
+APT0002,CUS0002,2026-12-17T11:00,"45 Bazaar Street, Coimbatore",On-site Equipment Finance Quote,Scheduled
+APT0003,CUS0005,2026-12-18T16:00,"9 Industrial Estate, Bengaluru",Credit Line Onboarding,Scheduled
+APT0004,CUS0004,2026-12-06T15:00,Anna Nagar Branch,Final Documentation Sign-off,Completed
+APT0005,CUS0007,2026-12-17T10:30,Head Office,Home Loan Consultation,Scheduled

@@ -1,0 +1,8 @@
+CustomerID,Name,Mobile,WhatsAppNo,Address,Type,Source,EnquiryDate,Status,AssignedTo,NextFollowUp,Remarks
+CUS0001,Ravi Kumar,9876543210,9876543210,"123 MG Road, Chennai",Individual,Walk-in,2026-12-10,Pending,Ananya,2026-12-16,Interested in home loan package; requested rate comparison
+CUS0002,Meera Textiles Pvt Ltd,9845011223,9845011223,"45 Bazaar Street, Coimbatore",Business,Referral,2026-12-12,Interested,Vikram,2026-12-17,Expanding textile unit; evaluating equipment finance
+CUS0003,Arjun Deshmukh,9765432109,9765432109,"18 FC Road, Pune",Individual,Online Ad,2026-12-07,Pending,Ananya,2026-12-14,Missed previous call; asked to call back in afternoon
+CUS0004,Kavitha Sundaram,9444012345,9444012345,"72 Anna Nagar, Chennai",Individual,Referral,2026-12-02,Converted,Vikram,,Documentation completed and policy issued
+CUS0005,Apex Hardware Mart,9900112233,9900112233,"9 Industrial Estate, Bengaluru",Business,Phone Enquiry,2026-12-15,New,Ananya,2026-12-16,New wholesale account enquiry from trade directory
+CUS0006,Suresh Menon,9895123456,9895123456,"31 Marine Drive, Kochi",Individual,Online Ad,2026-12-04,Rejected,Vikram,,Opted for local bank branch offer
+CUS0007,Priya Nair,9840123456,9840123456,,Individual,Walk-in,2026-12-16,Interested,,2026-12-16,
